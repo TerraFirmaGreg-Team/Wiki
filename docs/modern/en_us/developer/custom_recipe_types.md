@@ -388,6 +388,139 @@ Recipe with Vacuum Chamber Attachment:
   "temperature": 200.0
 }
 ```
+
+---
+
+
+## Ceramic Pot (`tfg:ceramic_pot`)
+
+> Ceramic Pots have 6 item in-slots, 2 fluid in-slots, 2 item out-slots, and 2 fluid out-slots.
+
+Ceramic Pot recipes use the same inputs, outputs, catalyst, tool, duration, and temperature methods as [Copper Pot Recipes](#copper-pot-tfgcopper_pot). Attachments are not supported.
+
+```js
+ServerEvents.recipes(event => {
+    event.recipes.tfg.ceramic_pot()
+        .id('tfg:ceramic_pot/honeyed_apple')
+        .itemInputs('#tfc:foods/apples', '2x firmalife:raw_honey')
+        .fluidInputs('#tfg:clean_water 600')
+        .itemOutputs('create:honeyed_apple')
+        .duration(200)
+        .temperature(500);
+});
+```
+
+#### Method & Argument Details
+
+- `.itemInputs(...ingredients)`: Accepts one or more item ingredients. Multi-stack ingredients can be placed within a single slot or distributed across multiple appliance input slots. Food ingredients automatically enforce a non-rotten check. Defaults to empty.
+    - Food items often don't stack, so it's better to keep their stack size as 1. Or keep the total item count < 6.
+    - `.itemInput(ingredient)`: Single ingredient overload for `.itemInputs()`.
+- `.fluidInputs(...fluids)`: Accepts one or more fluid stack ingredients (ex. `'#tfg:clean_water 600'`, `'minecraft:water 1000'`). Defaults to empty.
+    - `.fluidInput(fluid)`: Single fluid overload for `.fluidInputs()`.
+    - `.fluidInput(fluid, amount)`: Accepts a fluid ingredient/tag/string and an amount in `mB`.
+- `.catalyst(catalyst)`: Accepts an item ingredient for the catalyst slot (ex. `'#tfc:bowls'`). Consumed upon recipe completion by default (100% chance). Items placed in this slot must match the `#tfg:appliance_catalysts` tag. Items with this tag cannot go in main input slots. Defaults to empty.
+    - `.catalyst(catalyst, chance)`: Sets the catalyst ingredient and the consumption chance on recipe completion (from `0.0` to `1.0`, where `1.0` is 100% and `0.0` means non-consumed).
+    - `.catalystChance(chance)`: Sets the consumption chance for the catalyst upon recipe completion (from `0.0` to `1.0`). Defaults to `1.0` (100%). Can be `0` for non-consumption.
+- `.tool(tool)`: Accepts an item ingredient for the tool slot (ex. `'firmalife:spoon'`). Not consumed, but takes durability damage if the item is damageable. Items placed in this slot must match the `#tfg:appliance_tools` tag. Items with this tag cannot go in main input slots. Defaults to empty.
+    - Consider tools like GT circuits for preventing recipe conflicts.
+    - `.tool(tool, damage)`: Sets the tool ingredient and the durability damage inflicted per recipe completion.
+    - `.toolDamage(damage)`: Sets the durability damage dealt to the tool upon recipe completion. Defaults to `1`.
+- `.itemOutputs(...outputs)`: Accepts one or more item outputs, either as direct item stacks or `ItemStackProvider` objects from `kubejs_tfc` (ex. `TFC.isp.of('create:honeyed_apple').copyFood()`). Can handle multiple outputs with ISP information. Defaults to empty.
+    - `.itemOutput(output)`: Single item output overload for `.itemOutputs()`.
+- `.fluidOutputs(...fluids)`: Accepts one or more fluid stacks (ex. `'minecraft:lava 1000'`, `'firmalife:cream 10'`). Output fluids fill the first available output tank and overflow to subsequent tanks if space allows. Defaults to empty.
+    - `.fluidOutput(fluid)`: Single fluid output overload for `.fluidOutputs()`.
+    - `.fluidOutput(fluid, amount)`: Accepts a fluid registry ID or fluid object and an amount in `mB`.
+- `.duration(durationTicks)`: Sets the cooking duration in ticks. Defaults to `100`.
+- `.temperature(minTemp)`: Sets the minimum heat required in Celsius. Defaults to `0`.
+
+#### KubeJS Example
+
+```js
+ServerEvents.recipes(event => {
+    event.recipes.tfg.ceramic_pot()
+        .id('tfg:ceramic_pot/honeyed_apple_cooking')
+        .itemInputs('#tfc:foods/apples', '2x firmalife:raw_honey')
+        .fluidInputs('#tfg:clean_water 600', '#firmalife:oils 100')
+        .catalyst('#tfc:bowls')
+        .tool('firmalife:spoon')
+        .itemOutputs(
+          // Single ISP output.
+            TFC.isp.of('create:honeyed_apple').copyFood().addTrait('tfc:salted'),
+            '2x firmalife:ice_shavings'
+        )
+        .fluidOutputs('minecraft:lava 1000', 'firmalife:cream 10')
+        .duration(200)
+        .temperature(500);
+});
+```
+
+#### JSON Example
+
+Recipe type: `"tfg:ceramic_pot"`
+
+Standard recipe:
+```json
+{
+  "type": "tfg:ceramic_pot",
+  "item_ingredients": [
+    {
+      "tag": "tfc:foods/apples"
+    },
+    {
+      "item": "firmalife:raw_honey",
+      "count": 2
+    }
+  ],
+  "fluid_ingredients": [
+    {
+      "ingredient": "#tfg:clean_water",
+      "amount": 600
+    }
+  ],
+  "catalyst": {
+    "tag": "tfc:bowls"
+  },
+  "tool": {
+    "tag": "forge:tools/screwdrivers"
+  },
+  "tool_damage": 2,
+  "item_outputs": [
+    {
+      "stack": {
+        "item": "create:honeyed_apple"
+      },
+      "modifiers": [
+        {
+          "type": "tfc:copy_food"
+        },
+        {
+          "type": "tfc:add_trait",
+          "trait": "tfc:salted"
+        }
+      ]
+    },
+    {
+      "stack": {
+        "item": "firmalife:ice_shavings",
+        "count": 2
+      }
+    }
+  ],
+  "fluid_outputs": [
+    {
+      "fluid": "minecraft:lava",
+      "amount": 1000
+    },
+    {
+      "fluid": "firmalife:cream",
+      "amount": 10
+    }
+  ],
+  "duration": 200,
+  "temperature": 500.0
+}
+```
+
 ---
 
 ## Skillet (`tfg:skillet`)
