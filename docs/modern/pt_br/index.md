@@ -3,9 +3,9 @@ layout: HomeWithSidebar
 
 hero:
   name: TerraFirmaGreg Wiki
-  tagline: Modpack de Sobrevivência Como Deveria Ter Sido
+  tagline: Modpack de Sobrevivência Como Deveria Ser
   actions:
-    - theme: brand
+    - theme: marca
       text: Baixar no CurseForge
       link: https://www.curseforge.com/members/terrafirmagreg/projects
     - theme: alt
@@ -25,10 +25,10 @@ features:
     details: Mods adicionais que não vêm por padrão, mas combinam bem com o TFG.
     link: /modern/pt_br/modpack/optional-mods
     linkText: Ver lista
-  - title: Informações para Desenvolvedores
-    details: Documentação interna para membros e colaboradores da equipe.
-    link: /modern/pt_br/developer/cheat-sheet
-    linkText: Abrir folha de dicas KubeJS
+  - title: Atualizando e Reinstalando
+    details: Como atualizar ou reinstalar seu modpack sem quebrar nada.
+    link: /modern/pt_br/modpack/reinstalling
+    linkText: Instruções para atualização
 ---
 
 Quer que adicionemos mais conteúdo ou só passar tempo com a gente? Junte-se a nós no [Discord](https://discord.com/invite/AEaCzCTUwQ).

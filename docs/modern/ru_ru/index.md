@@ -25,9 +25,9 @@ features:
     details: Дополнительные моды, которые не включены по умолчанию, но всё ровно совместимы с TFG.
     link: /modern/ru_ru/modpack/optional-mods
     linkText: Посмотреть список
-  - title: Информация для разработчиков
+  - title: Обновление и переустановка
     details: Внутренняя документация для членов команды и участников.
-    link: /modern/ru_ru/developer/cheat-sheet
+    link: /modern/ru_ru/modpack/reinstalling
     linkText: Открыть шпаргалку для KubeJS
 ---
 
