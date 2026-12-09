@@ -20,11 +20,11 @@ order: 1
 ```
 
 - .itemIds
-  这用于访问该材料标签中的物品 ID 列表。结果是一个 Java Set。
+这用于访问该材料标签中的物品 ID 列表。结果是一个 Java Set。
 - .toArray()
-  这将列表（一个 Java Set）转换为 JavaScript 数组。
+这将列表（一个 Java Set）转换为 JavaScript 数组。
 - .map(String)
-  这将数组中的每个物品 ID 转换为字符串。大多数 js 函数都需要此步骤，但并非全部。
+这将数组中的每个物品 ID 转换为字符串。大多数 js 函数都需要此步骤，但并非全部。
 
 ## 标签减法
 
