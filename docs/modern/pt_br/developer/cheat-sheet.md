@@ -20,11 +20,11 @@ Aqui está um exemplo de como transformar uma tag de item em um array; você pod
 ```
 
 - .itemIds
-  Isso acessa a lista de IDs de itens dessa tag de ingrediente. O resultado é uma Coleção (Java Set).
+Isso acessa a lista de IDs de itens dessa tag de ingrediente. O resultado é uma Coleção (Java Set).
 - .toArray()
-  Isso converte a lista (que é um Java Set) em um array JavaScript.
+Isso converte a lista (que é um Java Set) em um array JavaScript.
 - .map(String)
-  Isso converte cada ID de item no array para string. Necessário para a maioria das funções js, mas não para todas.
+Isso converte cada ID de item no array para string. Necessário para a maioria das funções js, mas não para todas.
 
 ## Subtração de Tag
 

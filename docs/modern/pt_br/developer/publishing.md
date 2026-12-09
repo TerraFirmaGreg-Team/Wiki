@@ -20,7 +20,7 @@ Você pode fazer isso com a maioria dos launchers, mas **não** atualize estes m
 - _Drippy Loading Screen & FancyMenu_ - eles possuem atualmente [um bug](https://github.com/Keksuccino/Drippy-Loading-Screen/issues/118) que fazem a barra de progresso da nossa tela de carregamento parecer estranha. Quando e se isso for corrigido, então eles devem estar prontos para atualizar.
 - _KubeJS_ - Versão 2001.6.5-build.26 quebrou a API para itens comestíveis/bebíveis. Se eles alguma hora resolverem essa merda, está tudo bem em atualizar.
 - _PandaLib & Panda's Falling Trees_ - **nunca atualizem isso!** Versões mais recentes mudaram completamente como detecta árvores, e quebraram o sistema com as do TFC. Isso foi corrigido na versão 1.21 destes mods, mas o autor não suporta mais 1.20 (para evitar quebrar mais qualquer coisa). Também temos um monte de TFG-Core mixins em torno desta versão
-- _TFC Astikor Carts_ - **nunca atualizem isso!** Versões mais recentes não funcionam com os mixins TFG-Core, e mesmo assim, não contêm nada novo que queiramos.
+- _TFC Astikor Carts & AstikorCarts Redux_ - **nunca atualizem isso!** Versões mais recentes não funcionam com os mixins que o TFG-Core tem, e mesmo assim, não contêm nada novo que queiramos.
 - _ModernFix_ - Causa problemas com o empilhamento de itens e baldes de madeira que não funcionam depois da versão (5.27.51).
 - _TooManyRecipeViewers_ - Causa picos de lag ao visualizar receitas após a versão (0.8.1).
 
@@ -89,17 +89,17 @@ Se tudo estiver certo, copie o arquivo `config/crash_assistant/modlist.json` de 
 
 ## 8. Execute um teste num servidor linux
 
-Certifique-se de que tudo o que você mudou no modpack seja publicado em `dev`, depois espere o [build system](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/actions) terminar de construir uma compilação.
+Certifique-se de que tudo o que você mudou no modpack esteja publicado na `dev` e, em seguida, aguarde o [sistema de build](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/actions) finalizar a compilação.
 
-Consiga alguém com um servidor linux (tom e sakura podem ambos fazer isso) para baixar o serverpack construído e executá-lo. Alguns bugs e travamentos só aparecem nos servidores!
+Peça para alguém com um servidor linux (tom e sakura podem fazer isso) baixar o serverpack gerado e executá-lo. Alguns bugs e travamentos só aparecem nos servidores!
 
-Talvez você possa pular esta etapa se estiver fazendo uma publicação pequena, mas urgente, com um monte de correções de receitas ou algo, mas se não é urgente, é bom testar isso.
+Talvez você possa pular esta etapa se estiver fazendo uma publicação pequena, porém urgente, com um monte de correções de receitas ou algo assim, mas se não for urgente, é bom testar isso.
 
 ## 9. Últimos passos
 
 Se esta for a sua primeira vez publicando, certifique-se de que outro desenvolvedor experiente revise todos os seus passos antes de continuar!
 
-No topo do CHANGELOG.md do modpack, faça uma nova seção `## Não lançado` e mude a já existente para ter um número e data de lançamento apropriados. Deve seguir um formato como `## [0.xx.yy] - DD-MM-YYYY`.
+No topo do CHANGELOG.md do modpack, faça uma nova seção `## Unreleased` e mude a já existente para ter um número e data de lançamento apropriados. Deve seguir um formato como `## [0.xx.yy] - DD-MM-YYYY`.
 
 Dê um push nas suas alterações para a `dev`. Aguarde um pouco e o script de compilação criará um pull request. Revise tudo na descrição do pull request. Se tudo estiver correto, atribua o Xikaro como revisor e marque a solicitação como pronta para revisão.
 
