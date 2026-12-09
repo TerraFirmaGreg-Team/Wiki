@@ -15,12 +15,12 @@ Finish up any PR reviews and merge them in. If there's any last-minute things to
 ## 2. Check for any mod updates
 
 You can do this with most launchers, but do **not** update these mods:
-- *Drippy Loading Screen & FancyMenu* - they currently have [a bug](https://github.com/Keksuccino/Drippy-Loading-Screen/issues/118) that makes our loading screen's progress bar look weird. If/when that's fixed then these should be ok to update.
 - *KubeJS* - Version 2001.6.5-build.26 broke the API for edible/drinkable items. If they ever sort their shit out, it's ok to update this.
 - *PandaLib & Panda's Falling Trees* - **never update this!** Newer versions completely changed how it detects trees, and broke it working with TFC ones. This is fixed on the 1.21 version of these mods, but the author doesn't support 1.20 any more (to avoid breaking anything else). We also have a lot of TFG-Core mixins around this version.
 - *TFC Astikor Carts & AstikorCarts Redux* - **never update this!** Newer versions don't work with the mixins TFG-Core has, and don't contain anything new that we'd want anyway.
 - *ModernFix* - Causes issues with item stacking and wooden buckets not working after version (5.27.51).
 - *TooManyRecipeViewers* - Causes lag spikes when viewing recipes after version (0.8.1).
+- Anything related to *TaCZ* - There was a major update which added a lot of weapons and changes. Waiting on gamestar or someone to go through and decide what to do with them.
 
 It should be safe to update anything else, but be sure to run the game and test them a little before publishing.
 
