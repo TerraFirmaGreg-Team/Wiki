@@ -26,7 +26,7 @@ figure img {
 # Upgrading Java
 
 ::: warning NOTE
-Using ZGC WILL make it so that AllTheLeaks will send warnings in chat that your game has memory leaks. It does not. ZGC does not run the garbage collector as frequently as G1, so your default memory utilization will be higher. **This does not mean that your performance will be worse**. In fact, it will almost definitely will be better. If you do not want to use ZGC, do not include the Java arguments included in this guide. Java 21 will still perform better than Java 17.
+Using ZGC WILL make it so that AllTheLeaks will send warnings in chat that your game has memory leaks. It does not. ZGC does not run the garbage collector as frequently as G1, so your default memory utilization will be higher. **This does not mean that your performance will be worse**. In fact, it will almost definitely be better. If you do not want to use ZGC, do not include the Java arguments included in this guide. Java 21 will still perform better than Java 17.
 :::
 
 ## Prism
@@ -72,7 +72,7 @@ Using ZGC WILL make it so that AllTheLeaks will send warnings in chat that your 
 
 <figure>
   <img src="https://github.com/TerraFirmaGreg-Team/.github/blob/main/wiki/en_us/modpack/the-jvm-and-tfg/select_java_version.png?raw=true" alt="placeholder">
-  <figcaption>placeholder</figcaption>
+  <figcaption>Generally it's best to choose the latest version available.</figcaption>
 </figure>
 
 8. Check "Skip Java compatibility checks", check "Java Arguments" and paste these commands into the arguments field:
@@ -84,7 +84,7 @@ Lastly, click "Test Settings" to confirm that everything is working correctly. I
 
 <figure>
   <img src="https://github.com/TerraFirmaGreg-Team/.github/blob/main/wiki/en_us/modpack/the-jvm-and-tfg/skip_checks_args_test.png?raw=true" alt="placeholder">
-  <figcaption>placeholder</figcaption>
+  <figcaption>If the check fails, re-read this guide. You likely made a mistake somewhere.</figcaption>
 </figure>
 
 ## CurseForge
