@@ -17,12 +17,12 @@ Termine quaisquer revisões de PR e mescle-as. Se houver algo de última hora pa
 
 Você pode fazer isso com a maioria dos launchers, mas **não** atualize estes mods:
 
-- _Drippy Loading Screen & FancyMenu_ - eles possuem atualmente [um bug](https://github.com/Keksuccino/Drippy-Loading-Screen/issues/118) que fazem a barra de progresso da nossa tela de carregamento parecer estranha. Quando e se isso for corrigido, então eles devem estar prontos para atualizar.
 - _KubeJS_ - Versão 2001.6.5-build.26 quebrou a API para itens comestíveis/bebíveis. Se eles alguma hora resolverem essa merda, está tudo bem em atualizar.
 - _PandaLib & Panda's Falling Trees_ - **nunca atualizem isso!** Versões mais recentes mudaram completamente como detecta árvores, e quebraram o sistema com as do TFC. Isso foi corrigido na versão 1.21 destes mods, mas o autor não suporta mais 1.20 (para evitar quebrar mais qualquer coisa). Também temos um monte de TFG-Core mixins em torno desta versão
 - _TFC Astikor Carts & AstikorCarts Redux_ - **nunca atualizem isso!** Versões mais recentes não funcionam com os mixins que o TFG-Core tem, e mesmo assim, não contêm nada novo que queiramos.
 - _ModernFix_ - Causa problemas com o empilhamento de itens e baldes de madeira que não funcionam depois da versão (5.27.51).
 - _TooManyRecipeViewers_ - Causa picos de lag ao visualizar receitas após a versão (0.8.1).
+- Tudo relacionado ao _TaCZ_ - Houve uma grande atualização que adicionou muitas armas e mudanças. Estamos aguardando a Gamestar ou alguém decidir o que fazer com elas.
 
 Deve ser seguro atualizar qualquer outra coisa, mas certifique-se de executar o jogo e testá-lo um pouco antes de publicar.
 
