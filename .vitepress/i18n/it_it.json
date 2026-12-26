@@ -1,0 +1,54 @@
+{
+  "label": "Inglese",
+  "lang": "en-US",
+  "nav": {
+    "home": "Home",
+    "download": "Download",
+    "officialSite": "Sito Ufficiale",
+    "projects": "Progetti",
+    "discord": "Discord",
+    "fieldGuide": "Guida di campo",
+    "recipeBook": "Ricettario",
+    "questBook": "Quest Book"
+  },
+  "editLink": "Modifica questa pagina su GitHub",
+  "docFooter": {
+    "prev": "Pagina precedente",
+    "next": "Pagina successiva"
+  },
+  "outline": "In questa pagina",
+  "lastUpdated": "Ultimo aggiornamento",
+  "darkModeSwitchLabel": "Tema",
+  "sidebarMenuLabel": "Menu",
+  "returnToTopLabel": "Torna all'inizio",
+  "langMenuLabel": "Cambia lingua",
+  "notFound": {
+    "title": "PAGINA NON TROVATA",
+    "missingQuote": "Questa pagina non esiste.",
+    "untranslatedQuote": "Questa pagina non è ancora stata tradotta.",
+    "homeLink": "Portami alla home",
+    "englishLink": "Leggi in inglese",
+    "contributeLink": "Contribuisci su GitHub"
+  },
+  "search": {
+    "button": {
+      "buttonText": "Cerca",
+      "buttonAriaLabel": "Cerca"
+    },
+    "modal": {
+      "displayDetails": "Visualizza la lista dettagliata",
+      "resetButtonTitle": "Resetta ricerca",
+      "backButtonTitle": "Chiudi ricerca",
+      "noResultsText": "Nessun risultato per",
+      "footer": {
+        "selectText": "per selezionare",
+        "selectKeyAriaLabel": "invio",
+        "navigateText": "per navigare",
+        "navigateUpKeyAriaLabel": "freccia su",
+        "navigateDownKeyAriaLabel": "freccia giù",
+        "closeText": "per chiudere",
+        "closeKeyAriaLabel": "escape"
+      }
+    }
+  }
+}
