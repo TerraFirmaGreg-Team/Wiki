@@ -35,8 +35,14 @@ If your modpack has a strange bug that nobody else seems to have, often a **clea
 3. Launch the new instance as normal. Check that everything works properly before deleting your old instance!
 
 ## Servers
+1. Before making any changes, take a backup.
 1. Download and extract the server pack from our [GitHub](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/releases).
 2. Copy the new server pack files into your server, but into a separate folder from your current install.
-3. Copy and paste the `saves` and `backups` (optional) folders from your old instance into your new one, as well as anything else server-specific like the player whitelist.
-4. Launch the new instance as normal. Check that everything works properly before deleting your old instance!
-5. Your players will need to be on the same version in order to connect to your server. If they have an error about mod version mismatches (even if the mod versions look the same), that usually means they did not update correctly, and you should send them a link to this guide.
+3. Copy and paste the `world` and `backups` (optional) folders from your old instance into your new one, as well as anything else server-specific like the player whitelist.
+6. Launch the new instance as normal. Check that everything works properly before deleting your old instance!
+7. Your players will need to be on the same version in order to connect to your server. If they have an error about mod version mismatches (even if the mod versions look the same), that usually means they did not update correctly, and you should send them a link to this guide.
+
+## Troubleshooting
+* Ensure you have a backup to avoid potential data loss. 
+* For docker compose deployments, perform a `docker compose pull` to obtain the latest container image.
+* To isolate potential causes, try creating a fresh server with a new world. Confirm everything works by joining the game. If everything works, stop the server, replace that newly created world with a copy of your existing world from backup, and now start the server again. 
