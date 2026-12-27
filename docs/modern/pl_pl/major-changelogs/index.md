@@ -1,4 +1,4 @@
 ---
-title: Dziennik zmian głównych wersji
+title: Dzienniki zmian głównych wersji
 order: 2
 ---
