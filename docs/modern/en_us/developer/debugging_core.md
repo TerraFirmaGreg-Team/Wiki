@@ -36,9 +36,9 @@ Information taken from: https://www.jetbrains.com/help/idea/attach-to-process.ht
 8. Setting up breakpoints within TFGCore will break the execution once that point is reached, allowing you to inspect the internals.
 
 From step 5 you can also instead do:
-5*. Instead go to ``Run / Edit Configurations...``
-6*. Press Alt+Insert or click the + button to ``Add Configuration / Remote JVM Debug``.
-7*. Enter following parameters if they are not present:
+5. Instead go to ``Run / Edit Configurations...``
+6. Press Alt+Insert or click the + button to ``Add Configuration / Remote JVM Debug``.
+7. Enter following parameters if they are not present:
 <img width="952" height="226" alt="image" src="https://github.com/user-attachments/assets/1d158823-297f-4ab2-b24a-9946e7839bbe" />
 
 With this set up you'd need to run the instance of Prism and then launch the debug in the IntelliJ. But you can make the IDE launch the instance automatically:
